@@ -1,0 +1,453 @@
+{
+  "/v1/diff": {
+    "from": "2026-01-31",
+    "to": "2026-03-15",
+    "direction": "forward",
+    "total_days": 43,
+    "total_weeks": 6,
+    "calendar": {
+      "years": 0,
+      "months": 1,
+      "days": 15
+    },
+    "business_days": 29,
+    "iso_duration": "P1M15D"
+  },
+  "/v1/add": {
+    "input": "2026-12-22",
+    "result": "2026-12-31",
+    "weekday": "Thursday",
+    "is_business_day": true
+  },
+  "/v1/convert": {
+    "utc": "2026-11-07T06:30:00Z",
+    "unix_seconds": 1794033000,
+    "from": {
+      "timezone": "Asia/Manila",
+      "datetime": "2026-11-07T14:30:00+08:00",
+      "date": "2026-11-07",
+      "time": "14:30:00",
+      "weekday": "Saturday",
+      "utc_offset": "+08:00"
+    },
+    "to": {
+      "timezone": "America/New_York",
+      "datetime": "2026-11-07T01:30:00-05:00",
+      "date": "2026-11-07",
+      "time": "01:30:00",
+      "weekday": "Saturday",
+      "utc_offset": "-05:00"
+    }
+  },
+  "/v1/info": {
+    "date": "2026-11-07",
+    "weekday": "Saturday",
+    "weekday_number": 6,
+    "iso_year": 2026,
+    "iso_week": 45,
+    "quarter": 4,
+    "day_of_year": 311,
+    "days_in_year": 365,
+    "days_remaining_in_year": 54,
+    "days_in_month": 30,
+    "is_leap_year": false,
+    "is_weekend": true,
+    "unix_seconds": 1794009600
+  },
+  "/v1/holidays": {
+    "country": "PH",
+    "country_name": "Philippines",
+    "year": 2026,
+    "type": "public",
+    "count": 13,
+    "holidays": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      }
+    ],
+    "source": "date-holidays (CC BY 3.0)"
+  },
+  "/v1/overlap": {
+    "reference_timezone": "Asia/Manila",
+    "from": "2026-11-10T00:00:00+08:00",
+    "to": "2026-11-11T00:00:00+08:00",
+    "participants": [
+      {
+        "timezone": "Asia/Manila",
+        "work_start": "09:00",
+        "work_end": "18:00"
+      }
+    ],
+    "total_overlap_minutes": 60,
+    "windows": [
+      {
+        "start_utc": "2026-11-10T09:00:00Z",
+        "end_utc": "2026-11-10T10:00:00Z",
+        "duration_minutes": 60,
+        "local": [
+          {
+            "timezone": "Asia/Manila",
+            "start": "2026-11-10T17:00:00+08:00",
+            "end": "2026-11-10T18:00:00+08:00"
+          }
+        ]
+      }
+    ]
+  },
+  "/v1/cron": {
+    "expression": "0 9 * * 1-5",
+    "timezone": "Asia/Manila",
+    "description": "At 09:00, Monday through Friday",
+    "from": "2026-11-10T13:49:30.695Z",
+    "next_runs": [
+      {
+        "utc": "2026-11-11T01:00:00Z",
+        "local": "2026-11-11T09:00:00+08:00",
+        "weekday": "Wednesday"
+      }
+    ]
+  },
+  "/v1/parse": {
+    "text": "next friday at 3pm",
+    "timezone": "Asia/Manila",
+    "reference": "2026-11-07T14:00:00+08:00",
+    "count": 1,
+    "results": [
+      {
+        "matched": "next friday at 3pm",
+        "index": 0,
+        "start": {
+          "utc": "2026-11-13T07:00:00Z",
+          "local": "2026-11-13T15:00:00+08:00",
+          "date": "2026-11-13",
+          "weekday": "Friday"
+        },
+        "certain": [
+          "weekday"
+        ]
+      }
+    ]
+  },
+  "/v1/city": {
+    "at": "2026-11-10T13:49:31.430Z",
+    "results": [
+      {
+        "query": "Cebu",
+        "found": true,
+        "best": {
+          "name": "Cebu",
+          "country": "PH",
+          "region": "Cebu",
+          "timezone": "Asia/Manila",
+          "population": 806817,
+          "match": "exact",
+          "local_time": "2026-11-10T21:49:31+08:00",
+          "weekday": "Tuesday",
+          "utc_offset": "+08:00"
+        },
+        "alternatives": []
+      }
+    ]
+  },
+  "/v1/recurrence": {
+    "rrule": "FREQ=MONTHLY;BYDAY=2TU",
+    "timezone": "Asia/Manila",
+    "start": "2026-01-01T10:00",
+    "description": "every month on the 2nd Tuesday",
+    "count": 3,
+    "occurrences": [
+      {
+        "local": "2026-01-13T10:00:00+08:00",
+        "date": "2026-01-13",
+        "weekday": "Tuesday",
+        "utc": "2026-01-13T02:00:00Z"
+      }
+    ]
+  },
+  "/v1/business_hours": {
+    "mode": "deadline",
+    "timezone": "Asia/Manila",
+    "start": "2026-11-06T16:00:00+08:00",
+    "business_minutes": 120,
+    "deadline": "2026-11-09T10:00:00+08:00",
+    "deadline_utc": "2026-11-09T02:00:00Z",
+    "weekday": "Monday"
+  },
+  "/v1/business_day": {
+    "date": "2026-12-25",
+    "weekday": "Friday",
+    "is_business_day": false,
+    "reason": "holiday",
+    "holiday": "Christmas Day",
+    "next_business_day": "2026-12-28",
+    "previous_business_day": "2026-12-24",
+    "month": {
+      "business_days": 21,
+      "first_business_day": "2026-12-01",
+      "last_business_day": "2026-12-31",
+      "business_day_number": null
+    }
+  },
+  "/v1/pay_dates": {
+    "schedule": "semi_monthly",
+    "adjust": "previous",
+    "count": 4,
+    "pay_dates": [
+      {
+        "scheduled": "2026-12-15",
+        "pay_date": "2026-12-15",
+        "weekday": "Tuesday",
+        "adjusted": false
+      }
+    ]
+  },
+  "/v1/stay": {
+    "date": "2026-10-01",
+    "rule": {
+      "max_days": 90,
+      "window_days": 180,
+      "window_start": "2026-04-05",
+      "window_end": "2026-10-01"
+    },
+    "days_used": 66,
+    "days_remaining": 24,
+    "overstay_days": 0,
+    "in_compliance": true,
+    "first_overstay": null,
+    "max_stay": {
+      "entry": "2026-11-01",
+      "days_allowed": 24,
+      "latest_exit": "2026-11-24"
+    },
+    "next_full_stay_date": "2026-12-30",
+    "note": "Entry and exit days both count. A planning aid; border officials and the official calculator have the final say."
+  },
+  "/v1/timestamp": {
+    "timezone": "Asia/Manila",
+    "count": 4,
+    "ok": 4,
+    "results": [
+      {
+        "input": 1762500000,
+        "ok": true,
+        "format": "unix_seconds",
+        "utc": "2025-11-07T07:20:00Z",
+        "unix_seconds": 1762500000,
+        "unix_ms": 1762500000000,
+        "local": "2025-11-07T15:20:00+08:00",
+        "assumed_timezone": null,
+        "ambiguous": false,
+        "alternatives": []
+      }
+    ]
+  },
+  "/v1/dst": {
+    "timezone": "America/New_York",
+    "year": 2026,
+    "observes_dst": true,
+    "standard_offset": "-05:00",
+    "dst_offset": "-04:00",
+    "transitions": [
+      {
+        "at_utc": "2026-03-08T07:00:00Z",
+        "local_before": "2026-03-08T02:00:00-05:00",
+        "local_after": "2026-03-08T03:00:00-04:00",
+        "offset_before": "-05:00",
+        "offset_after": "-04:00",
+        "change_minutes": 60,
+        "type": "clocks_forward"
+      }
+    ],
+    "check": {
+      "local": "2026-03-08T02:30:00",
+      "status": "skipped",
+      "instants": [],
+      "resolved": "2026-03-08T03:30:00-04:00",
+      "note": "This local time does not exist: clocks jump forward 60 minutes. Most systems shift it forward to 03:30."
+    }
+  },
+  "/v1/sla": {
+    "timezone": "Asia/Manila",
+    "start": "2026-11-06T16:00:00+08:00",
+    "now": "2026-11-09T10:30:00+08:00",
+    "sla_minutes": 240,
+    "elapsed_business_minutes": 120,
+    "remaining_business_minutes": 120,
+    "breached": false,
+    "breached_by_business_minutes": 0,
+    "percent_used": 50,
+    "status": "running",
+    "resumes_at": null,
+    "deadline": "2026-11-09T12:30:00+08:00",
+    "deadline_utc": "2026-11-09T04:30:00Z",
+    "deadline_weekday": "Monday"
+  },
+  "/v1/free_slots": {
+    "timezone": "Asia/Manila",
+    "range": {
+      "start": "2026-11-10T00:00:00+08:00",
+      "end": "2026-11-12T00:00:00+08:00"
+    },
+    "duration_minutes": 30,
+    "free_windows": [
+      {
+        "start": "2026-11-10T16:00:00+08:00",
+        "end": "2026-11-10T17:00:00+08:00",
+        "start_utc": "2026-11-10T08:00:00Z",
+        "end_utc": "2026-11-10T09:00:00Z",
+        "minutes": 60
+      }
+    ],
+    "count": 3,
+    "slots": [
+      {
+        "start_utc": "2026-11-10T08:00:00Z",
+        "end_utc": "2026-11-10T08:30:00Z",
+        "local": [
+          {
+            "timezone": "Asia/Manila",
+            "start": "2026-11-10T16:00:00+08:00",
+            "end": "2026-11-10T16:30:00+08:00"
+          }
+        ]
+      }
+    ]
+  },
+  "/v1/subscription": {
+    "start": "2026-01-31",
+    "billing_start": "2026-01-31",
+    "interval": "month",
+    "interval_count": 1,
+    "as_of": "2026-03-10",
+    "status": "active",
+    "current_period": {
+      "number": 2,
+      "start": "2026-02-28",
+      "end": "2026-03-30",
+      "days": 31,
+      "days_elapsed": 10,
+      "days_remaining": 21
+    },
+    "next_renewal": "2026-03-31",
+    "next_renewal_weekday": "Tuesday",
+    "cancel_by": "2026-03-24",
+    "cancel_by_passed": false,
+    "upcoming_renewals": [
+      "2026-03-31"
+    ],
+    "proration": {
+      "amount": 30,
+      "daily_rate": 0.967742,
+      "used": 9.68,
+      "unused": 20.32,
+      "ratio_unused": 0.677419
+    },
+    "note": "Renewals are measured from the first billing date, so month-end anchors stay at month end (Jan 31 -> Feb 28 -> Mar 31). Proration is by whole days as of the start of as_of."
+  },
+  "/v1/market": {
+    "exchange": "XNYS",
+    "name": "New York Stock Exchange (same holidays as Nasdaq)",
+    "timezone": "America/New_York",
+    "date": "2026-11-27",
+    "weekday": "Friday",
+    "is_trading_day": true,
+    "reason": null,
+    "holiday": null,
+    "early_close": "Day after Thanksgiving",
+    "session": {
+      "open": "2026-11-27T09:30:00-05:00",
+      "close": "2026-11-27T13:00:00-05:00",
+      "open_utc": "2026-11-27T14:30:00Z",
+      "close_utc": "2026-11-27T18:00:00Z",
+      "break": null
+    },
+    "previous_trading_day": "2026-11-25",
+    "next_trading_day": "2026-11-30",
+    "settlement": {
+      "cycle": "T+1",
+      "settlement_date": "2026-11-30",
+      "note": "US equities settle T+1 (since 2024-05-28); settlement also skips Columbus Day and Veterans Day, when markets are open but banks are closed."
+    },
+    "status": {
+      "at": "2026-11-27T17:00:00Z",
+      "local": "2026-11-27T12:00:00-05:00",
+      "is_open": true,
+      "phase": "open",
+      "next_open": "2026-11-30T14:30:00Z",
+      "next_close": "2026-11-27T18:00:00Z"
+    },
+    "calendar": null,
+    "note": "Regular sessions only (no pre/after-hours). Unscheduled closures (e.g. national mourning days) are added when announced."
+  },
+  "/v1/date_range": {
+    "period": "last_month",
+    "timezone": "America/New_York",
+    "as_of": "2026-11-10",
+    "label": "October 2026",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-31",
+    "days": 31,
+    "start": "2026-10-01T00:00:00-04:00",
+    "end_exclusive": "2026-11-01T00:00:00-04:00",
+    "start_utc": "2026-10-01T04:00:00Z",
+    "end_exclusive_utc": "2026-11-01T04:00:00Z",
+    "comparison": {
+      "type": "previous_year",
+      "method": "same dates one year earlier",
+      "label": "October 2025",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-31",
+      "days": 31,
+      "start": "2025-10-01T00:00:00-04:00",
+      "end_exclusive": "2025-11-01T00:00:00-04:00",
+      "start_utc": "2025-10-01T04:00:00Z",
+      "end_exclusive_utc": "2025-11-01T04:00:00Z"
+    }
+  },
+  "/v1/business_day_schedule": {
+    "rule": "nth_business_day",
+    "description": "3rd business day of every month at 09:00 (Europe/London); holidays: GB public holidays",
+    "timezone": "Europe/London",
+    "adjust": "none",
+    "from": "2026-11-10T00:00:00+00:00",
+    "count": 2,
+    "runs": [
+      {
+        "date": "2026-12-03",
+        "datetime": "2026-12-03T09:00:00+00:00",
+        "utc": "2026-12-03T09:00:00Z",
+        "weekday": "Thursday",
+        "scheduled_date": "2026-12-03",
+        "adjusted": false,
+        "is_business_day": true
+      }
+    ],
+    "check": {
+      "date": "2026-11-10",
+      "weekday": "Tuesday",
+      "is_business_day": true,
+      "reason": null,
+      "runs": false,
+      "run_times": []
+    }
+  },
+  "/v1/time_buckets": {
+    "timezone": "America/New_York",
+    "bucket": "day",
+    "size": 1,
+    "from": "2026-10-31T00:00:00-04:00",
+    "to": "2026-11-03T00:00:00-05:00",
+    "count": 3,
+    "buckets": [
+      {
+        "label": "2026-10-31",
+        "start": "2026-10-31T00:00:00-04:00",
+        "end": "2026-11-01T00:00:00-04:00",
+        "start_utc": "2026-10-31T04:00:00Z",
+        "end_utc": "2026-11-01T04:00:00Z",
+        "hours": 24
+      }
+    ]
+  }
+}
